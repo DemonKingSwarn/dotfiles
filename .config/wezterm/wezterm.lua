@@ -1,11 +1,11 @@
 local wezterm = require("wezterm")
-local colours = require("colours")
+--local colours = require("colours")
 
 local config = {
   default_cursor_style = "SteadyBar",
 
   font = wezterm.font_with_fallback {
-    "LythMono Nerd Font",
+    "HelixMono Regular",
     { family = "YujiBoku", weight = "Regular" },
     { family = "Akshar", weight = "Regular" },
     "NotoColorEmoji Regular",
@@ -19,8 +19,8 @@ local config = {
   window_close_confirmation = "NeverPrompt",
   default_prog = { "zsh" },
 
-  --color_scheme = "tokyonight",
-  colors = colours.colours,
+  color_scheme = "tokyonight",
+  --colors = colours.colours,
 }
 
 return config

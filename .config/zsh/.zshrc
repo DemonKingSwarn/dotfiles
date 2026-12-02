@@ -69,6 +69,8 @@ eval "$(zoxide init --cmd cd zsh)"
 eval "$(starship init zsh)"
 eval "$(atuin init zsh)"
 
+export PATH="$PATH:/home/swarn/projects/raddebugger/build"
+
 if [ "$TERM_PROGRAM" = "tmux" ]; then
   figlet "tmux"
 else

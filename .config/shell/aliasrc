@@ -63,7 +63,7 @@ else
         alias ls='eza --icons --group-directories-first'
         alias ll='eza -lgh --icons --group-directories-first'
         alias la='eza -lagh --icons --group-directories-first'
-        alias tree='eza -aT --icons'
+        alias tree='eza -T --icons'
 fi
 
 # Confirmations
@@ -73,6 +73,9 @@ alias ln='ln -i'
 alias cp='cpg -ig'
 
 alias scheiße="bash"
+
+alias jai='jai-linux'
+alias rad='EGL_PLATFORM=x11 raddbg'
 
 #alias shred='shred -f -u -z -v -n 3'
 

@@ -88,7 +88,7 @@ binds {
     Super+Shift+Slash { show-hotkey-overlay; }
 
     Super+Return { spawn "wezterm"; }
-    Alt+Return { spawn "alacritty"; }
+    Alt+Return { spawn "josh"; }
     Super+D { spawn "rofi" "-show" "drun"; }
     //Super+D { spawn "vicinae" "toggle"; }
     Super+E { spawn "vicinae" "vicinae://launch/core/search-emojis"; }

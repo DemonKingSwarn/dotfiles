@@ -33,7 +33,6 @@ yes, i got nvidia gpu and i use wayland
     HYPRCURSOR_THEME "Bibata-Modern-Ice"
     HYPRCURSOR_SIZE "24"
 
-    MESA_VK_DEVICE_SELECT=nvk
     // __GLX_VENDOR_LIBRARY_NAME "nvidia"
     __GL_VRR_ALLOWED "1"
     WLR_NO_HARDWARE_CURSORS "1"
@@ -110,7 +109,7 @@ binds {
     Super+Shift+Slash { show-hotkey-overlay; }
 
     Super+Return { spawn "wezterm"; }
-    Alt+Return { spawn "alacritty"; }
+    Alt+Return { spawn "josh"; }
     Super+D { spawn "rofi" "-show" "drun"; }
     //Super+D { spawn "vicinae" "toggle"; }
     Super+E { spawn "vicinae" "vicinae://launch/core/search-emojis"; }
@@ -276,126 +275,127 @@ input {
 just the right amount of blur/transparency/floating
 
 #+begin_src kdl :tangle yes
-window-rule {
-  match app-id="waterfox" title=r#"^File Upload$"#
-  open-floating true
-}
-
-// Godot rules
-window-rule {
-    match app-id="Godot" title="Create New Node"
-    match app-id="Godot" title="Godot Engine - Project Manager"
-    match app-id="xdg-desktop-portal-gtk" title="Open Files"
+  window-rule {
+    match app-id="waterfox" title=r#"^File Upload$"#
     open-floating true
-    default-window-height { fixed 750; }
-}
-
-// terminals
-window-rule {
-  match app-id=r#"^org\.wezfurlong\.wezterm$"#
-  match app-id=r#"^com\.mitchellh\.ghostty$"#
-  match app-id=r#"^Alacritty$"#
-  match app-id=r#"^foot|footclient|St|st$"#
-
-  background-effect {
-    blur true;
   }
-}
 
-// browser and shit
-window-rule {
-  match app-id=r#"^helium$"#
-  match app-id=r#"^Helium$"#
-  match app-id=r#"^thunar$"#
-  match app-id=r#"^org.gnome.Nautilus$"#
-  match app-id=r#"^emacs$"#
-
-  opacity 0.95
-  background-effect {
-    blur true;
+  // Godot rules
+  window-rule {
+      match app-id="Godot" title="Create New Node"
+      match app-id="Godot" title="Godot Engine - Project Manager"
+      match app-id="xdg-desktop-portal-gtk" title="Open Files"
+      open-floating true
+      default-window-height { fixed 750; }
   }
-}
 
-window-rule {
-  match app-id="SuperPacker"
-  open-floating true
-}
+  // terminals
+  window-rule {
+    match app-id=r#"^org\.wezfurlong\.wezterm$"#
+    match app-id=r#"^com\.mitchellh\.ghostty$"#
+    match app-id=r#"^Alacritty$"#
+    match app-id=r#"^foot|footclient|St|st$"#
 
-window-rule {
-    match app-id="" title="Picture-in-Picture"
+    background-effect {
+      blur true;
+    }
+  }
+
+  // browser and shit
+  window-rule {
+    match app-id=r#"^helium$"#
+    match app-id=r#"^Helium$"#
+    match app-id=r#"^thunar$"#
+    match app-id=r#"^josh$"#
+    match app-id=r#"^org.gnome.Nautilus$"#
+    match app-id=r#"^emacs$"#
+
+    opacity 0.95
+    background-effect {
+      blur true;
+    }
+  }
+
+  window-rule {
+    match app-id="SuperPacker"
     open-floating true
-    //default-column-width { fixed 480; }
-    //default-window-height { fixed 270; }
-    default-floating-position x=50 y=50 relative-to="top-right"
-}
+  }
 
-window-rule {
-    geometry-corner-radius 25
-    clip-to-geometry true
-}
+  window-rule {
+      match app-id="" title="Picture-in-Picture"
+      open-floating true
+      //default-column-width { fixed 480; }
+      //default-window-height { fixed 270; }
+      default-floating-position x=50 y=50 relative-to="top-right"
+  }
 
-window-rule {
-    match app-id="vesktop"
-    block-out-from "screen-capture"
-}
+  window-rule {
+      geometry-corner-radius 25
+      clip-to-geometry true
+  }
 
-window-rule {
-    match app-id="waterfox" title=r#"^Whatsapp"#
-    block-out-from "screen-capture"
-}
+  window-rule {
+      match app-id="vesktop"
+      block-out-from "screen-capture"
+  }
 
-window-rule {
-    match is-window-cast-target=true
+  window-rule {
+      match app-id="waterfox" title=r#"^Whatsapp"#
+      block-out-from "screen-capture"
+  }
 
-    focus-ring {
-        active-color "#f38ba8"
-        inactive-color "#7d0d2d"
-    }
+  window-rule {
+      match is-window-cast-target=true
 
-    border {
-        inactive-color "#7d0d2d"
-    }
+      focus-ring {
+          active-color "#f38ba8"
+          inactive-color "#7d0d2d"
+      }
 
-    shadow {
-        color "#7d0d2d70"
-    }
+      border {
+          inactive-color "#7d0d2d"
+      }
 
-    tab-indicator {
-        active-color "#f38ba8"
-        inactive-color "#7d0d2d"
-    }
-}
+      shadow {
+          color "#7d0d2d70"
+      }
 
-layer-rule {
-  match namespace="^wallpaper$"
-  place-within-backdrop true
-}
+      tab-indicator {
+          active-color "#f38ba8"
+          inactive-color "#7d0d2d"
+      }
+  }
 
-layer-rule {
-  match namespace="waybar"
-  opacity 0.99
-}
-
-layer-rule {
-    match namespace="swaync-notification-window"
-    block-out-from "screen-capture"
-}
-
-
-layer-rule {
-    match namespace="awww"
-    geometry-corner-radius 12
+  layer-rule {
+    match namespace="^wallpaper$"
     place-within-backdrop true
-}
-
-layer-rule {
-  match namespace="rofi"
-
-  background-effect {
-    blur true;
-    xray false;
   }
-}
+
+  layer-rule {
+    match namespace="waybar"
+    opacity 0.99
+  }
+
+  layer-rule {
+      match namespace="swaync-notification-window"
+      block-out-from "screen-capture"
+  }
+
+
+  layer-rule {
+      match namespace="awww"
+      geometry-corner-radius 12
+      place-within-backdrop true
+  }
+
+  layer-rule {
+    match namespace="rofi"
+
+    background-effect {
+      blur true;
+      xray false;
+    }
+  }
 #+end_src
 
 ** Monitor Config

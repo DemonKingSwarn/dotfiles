@@ -41,7 +41,7 @@
       "10": "十"
     },
     "sort-by-number": true,
-    "active-only": true,
+    "active-only": false,
     "justify": "center"
   },
 
