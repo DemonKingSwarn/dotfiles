@@ -53,8 +53,8 @@ hl.config({
     border_size = 2,
 
     col = {
-      active_border = "rgb(ff007c)",
-      inactive_border = "rgb(1F1F1F)",
+      active_border = "rgb(efa370)",
+      inactive_border = "rgb(421502)",
     },
 
     allow_tearing = false,
@@ -79,6 +79,7 @@ hl.config({
       enabled = true,
       range = 20,
       render_power = 2,
+      color = "rgba(180000b3)",
     },
   },
 

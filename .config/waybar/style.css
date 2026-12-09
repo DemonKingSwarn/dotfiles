@@ -1,3 +1,5 @@
+@import "colors.css";
+
 * {
   padding: 0;
   margin: 0;
@@ -27,8 +29,8 @@
 }
 
 window#waybar {
-  color: #cdd6f4;              /* text */
-  background: #1e1e2e;         /* base */
+  color: @fg;
+  background: @bg;
   font-family: LythMono Nerd Font, YujiBoku, Noto Color Emoji;
   font-size: 15px;
   font-weight: 900;
@@ -42,9 +44,9 @@ window#waybar {
 
 /* Workspaces */
 #workspaces button {
-  color: #cdd6f4;
-  background: #1e1e2e;
-  border: 2pt solid #bac2de;   /* subtext */
+  color: @fg;
+  background: @bg;
+  border: 2pt solid @muted;
   margin-right: 3pt;
   min-width: 15pt;
   padding: 0 3.75pt;
@@ -55,117 +57,118 @@ window#waybar {
 }
 
 #workspaces button:hover {
-  color: #f5c2e7;              /* pink */
-  border-color: #f5c2e7;
+  color: @rose;
+  border-color: @rose;
 }
 
 #workspaces button.visible,
 #workspaces button.visible:hover,
 #workspaces button.active,
 #workspaces button.active:hover {
-  color: #a6e3a1;              /* green */
-  border-color: #a6e3a1;
+  color: @olive;
+  background: @selected;
+  border-color: @olive;
 }
 
 #workspaces button.urgent {
-  color: #f38ba8;              /* red */
-  border-color: #f38ba8;
+  color: @ember;
+  border-color: @ember;
 }
 
 /* Launcher */
 #custom-rofi {
-  color: #1e1e2e;
-  border: 2pt solid #89b4fa;   /* blue */
-  background: #89b4fa;
+  color: @bg;
+  border: 2pt solid @copper;
+  background: @copper;
   padding: 0 6pt;
 }
 
 /* Window title */
 #window {
-  border-bottom: 2pt solid #f5c2e7; /* pink */
+  border-bottom: 2pt solid @rose;
 }
 
 /* Tray */
 #tray {
-  border-bottom: 2pt solid #6c7086; /* overlay */
-  background: #313244;             /* surface0 */
+  border-bottom: 2pt solid @border;
+  background: @surface;
   padding: 0 6pt;
 }
 
 /* System stats */
 #disk {
-  border-bottom: 2pt solid #f38ba8; /* red */
+  border-bottom: 2pt solid @ember;
 }
 
 #cpu {
-  border-bottom: 2pt solid #fab387; /* peach */
+  border-bottom: 2pt solid @copper;
 }
 
 #custom-nettraf {
-  border-bottom: 2pt solid #f9e2af; /* yellow */
+  border-bottom: 2pt solid @gold;
 }
 
 #custom-cpu_temp.critical {
-  color: #f38ba8;
-  border-bottom: 2pt solid #f38ba8;
+  color: @ember;
+  border-bottom: 2pt solid @ember;
 }
 
 #custom-cpu_temp.unknown {
-  color: #6c7086;
-  border-bottom: 2pt solid #6c7086;
+  color: @border;
+  border-bottom: 2pt solid @border;
 }
 
 #backlight {
-  border-bottom: 2pt solid #f9e2af; /* yellow */
+  border-bottom: 2pt solid @gold;
 }
 
 #custom-memory {
-  border-bottom: 2pt solid #89b4fa; /* blue */
+  border-bottom: 2pt solid @copper;
 }
 
 /* Audio */
 #custom-volume,
 #pulseaudio {
-  border-bottom: 2pt solid #94e2d5; /* teal */
+  border-bottom: 2pt solid @sage;
 }
 
 #pulseaudio.muted {
-  color: #f38ba8;
-  border-bottom: 2pt solid #f38ba8;
+  color: @ember;
+  border-bottom: 2pt solid @ember;
 }
 
 /* Battery */
 #battery {
-  border-bottom: 2pt solid #a6e3a1; /* green */
+  border-bottom: 2pt solid @olive;
 }
 
 #battery.critical,
 #battery.charging.critical {
-  color: #f38ba8;
-  border-bottom: 2pt solid #f38ba8;
+  color: @ember;
+  border-bottom: 2pt solid @ember;
 }
 
 #battery.warning,
 #battery.charging.warning {
-  color: #fab387; /* peach */
-  border-bottom: 2pt solid #fab387;
+  color: @copper;
+  border-bottom: 2pt solid @copper;
 }
 
 /* Clock & Network */
 #custom-clock {
-  border-bottom: 2pt solid #a6e3a1;
+  border-bottom: 2pt solid @olive;
 }
 
 #custom-internet,
 #network {
-  border-bottom: 2pt solid #f5c2e7;
+  border-bottom: 2pt solid @rose;
 }
 
 /* Modes */
 #mode,
 #submap {
-  color: #1e1e2e;
-  border: 2pt solid #cba6f7;   /* mauve */
-  background: #cba6f7;
+  color: @bg;
+  border: 2pt solid @gold;
+  background: @gold;
   padding: 0 4.5pt;
 }

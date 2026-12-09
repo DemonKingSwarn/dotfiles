@@ -28,11 +28,11 @@
         "format-icons": {
             "notification": "󱅫",
             "none": "󰂚",
-            "dnd-notification": "󱏧<span foreground='#1e1e2e'><sup></sup></span>",
+            "dnd-notification": "󱏧<span foreground='#180000'><sup></sup></span>",
             "dnd-none": "󱏧",
-            "inhibited-notification": "󰂚<span foreground='#1e1e2e'><sup></sup></span>",
+            "inhibited-notification": "󰂚<span foreground='#180000'><sup></sup></span>",
             "inhibited-none": "󰂚",
-            "dnd-inhibited-notification": "<span foreground='#1e1e2e'><sup></sup></span>",
+            "dnd-inhibited-notification": "<span foreground='#180000'><sup></sup></span>",
             "dnd-inhibited-none": "󱏧"
         },
         "return-type": "json",

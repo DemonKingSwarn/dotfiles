@@ -4,13 +4,13 @@ configuration {
 }
 
 * {
-  bg:      #1a1b2ee6;
-  bg-alt:  #24253acc;
-  bg-card: #16161ecc;
-  fg:      #c0caf5;
-  fg-muted: #a9b1d6;
-  accent:  #7aa2f7;
-  active:  #bb9af7;
+  bg:      #180000;
+  bg-alt:  #2f1202;
+  bg-card: #1e1200;
+  fg:      #f3ddc5;
+  fg-muted: #c5a58c;
+  accent:  #efa370;
+  active:  #efc273;
 }
 
 window {
@@ -26,7 +26,7 @@ mainbox {
   spacing: 14px;
   background-color: @bg;
   border: 1px;
-  border-color: #3b3f5c;
+  border-color: #a47760;
   border-radius: 12px;
 }
 
@@ -79,7 +79,7 @@ element {
 }
 
 element selected {
-  background-color: @bg-card;
+  background-color: #4b0303;
   text-color: @fg;
   border-color: @active;
 }

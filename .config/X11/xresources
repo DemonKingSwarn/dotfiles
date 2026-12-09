@@ -42,3 +42,10 @@ st.alpha: 0.9
 
 *color7:  #c0caf5
 *color15: #ffffff
+
+! nsxiv Tartarus theme
+Nsxiv.window.background: #180000
+Nsxiv.window.foreground: #f3ddc5
+Nsxiv.bar.background: #2f1202
+Nsxiv.bar.foreground: #f3ddc5
+Nsxiv.mark.foreground: #efa370

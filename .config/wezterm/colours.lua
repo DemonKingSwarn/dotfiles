@@ -1,31 +1,31 @@
 return {
   colours = {
-    foreground = "#D7DBE9",
-    background = "#060114",
-
-    cursor_bg = "#D7DBE9",
-    cursor_fg = "#060114",
-    cursor_border = "#D7DBE9",
-
+    foreground = "#f3ddc5",
+    background = "#180000",
+    cursor_bg = "#efc273",
+    cursor_fg = "#180000",
+    cursor_border = "#efc273",
+    selection_bg = "#4b0303",
+    selection_fg = "#fff1dd",
     ansi = {
-      "#060114", -- black
-      "#9c8ba9", -- red
-      "#a1c4e4", -- green
-      "#c4f6ff", -- yellow
-      "#757b9d", -- blue
-      "#aaa2ce", -- magenta
-      "#bad8ff", -- cyan
-      "#D7DBE9", -- white
+      "#180000", -- black
+      "#ff9185", -- red
+      "#c5cc89", -- green
+      "#efc273", -- yellow
+      "#efa370", -- blue
+      "#e4a1aa", -- magenta
+      "#acd0b2", -- cyan
+      "#f3ddc5", -- white
     },
     brights = {
-      "#66656b", -- bright black
-      "#b39fc5", -- bright red
-      "#aedcff", -- bright green
-      "#bcfbff", -- bright yellow
-      "#898fb9", -- bright blue
-      "#c1b6ee", -- bright magenta
-      "#caf0ff", -- bright cyan
-      "#f3f4ff", -- bright white
+      "#a47760", -- bright black
+      "#ffb0a3", -- bright red
+      "#dce5a4", -- bright green
+      "#ffdb99", -- bright yellow
+      "#ffc39e", -- bright blue
+      "#f6bfca", -- bright magenta
+      "#c7e9ca", -- bright cyan
+      "#fff1dd", -- bright white
     },
   },
 }

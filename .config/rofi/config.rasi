@@ -19,7 +19,7 @@ configuration {
 
 entry {
     placeholder: "";
-    text-color: #dddddd;
+    text-color: #f3ddc5;
     padding: 8px 0 8px 8px;
 }
 
@@ -30,14 +30,30 @@ inputbar {
 
 * {
     separatorcolor: transparent;
-    selected-normal-background: rgba(255,255,255, 5%);
+    foreground: #f3ddc5;
+    normal-foreground: #f3ddc5;
+    alternate-normal-foreground: #f3ddc5;
+    selected-normal-foreground: #fff1dd;
+    urgent-background: #4b0303;
+    urgent-foreground: #ff9185;
+    alternate-urgent-background: #4b0303;
+    alternate-urgent-foreground: #ff9185;
+    selected-urgent-background: #421502;
+    selected-urgent-foreground: #ff9185;
+    active-background: #1e1200;
+    active-foreground: #efc273;
+    alternate-active-background: #1e1200;
+    alternate-active-foreground: #efc273;
+    selected-active-background: #421502;
+    selected-active-foreground: #efc273;
+    selected-normal-background: #4b0303;
     normal-background: rgba(255,255,255, 0%);
     alternate-normal-background: rgba(255,255,255, 0%);
 }
 
 mainbox {
     border: 2px;
-    border-color: rgba(255,255,255, 20%);
+    border-color: #a47760;
     border-radius: 10px;
     padding: 10px;
 }
@@ -45,8 +61,8 @@ mainbox {
 window {
     border-radius: 11px;
     border: 1px solid;
-    border-color: #000000;
-    background-color: rgba(38,43,52,85%);
+    border-color: #421502;
+    background-color: #180000;
     padding: 0px;
     width: 30%;
 }
@@ -64,11 +80,11 @@ element {
 }
 
 element-text {
-    text-color: #e1e1e1;
+    text-color: inherit;
 }
 
 #scrollbar {
-    handle-color: #3a3f4a;
+    handle-color: #a47760;
     handle-width: 4px ;
     padding: 0;
 }
