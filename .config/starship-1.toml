@@ -1,0 +1,44 @@
+add_newline = true
+palette = "tartarus"
+command_timeout = 100000000
+
+[aws]
+style = "bold copper"
+
+[character]
+error_symbol = "[❯](bold ember)"
+success_symbol = "[❯](bold olive)"
+
+[cmd_duration]
+style = "bold gold"
+
+[directory]
+style = "bold olive"
+
+[git_branch]
+style = "bold rose"
+
+[git_status]
+style = "bold ember"
+
+[hostname]
+style = "bold peach"
+
+[line_break]
+disabled = true
+
+[package]
+disabled = true
+
+[username]
+format = "[$user]($style) on "
+style_user = "bold sage"
+
+[palettes.tartarus]
+copper = "#efa370"
+ember = "#ff9185"
+olive = "#c5cc89"
+gold = "#efc273"
+rose = "#e4a1aa"
+peach = "#ffc39e"
+sage = "#acd0b2"
