@@ -1,12 +1,13 @@
-@define-color bg rgba(6, 1, 20, 0.92);
-@define-color bg-solid #060114;
-@define-color bg-alt rgba(6, 1, 20, 0.86);
-@define-color bg-hover rgba(215, 219, 233, 0.07);
-@define-color border rgba(215, 219, 233, 0.15);
-@define-color text #d7dbe9;
-@define-color text-muted rgba(215, 219, 233, 0.7);
-@define-color accent #757b9d;
-@define-color urgent #9c8ba9;
+@define-color bg rgba(24, 0, 0, 0.92);
+@define-color bg-solid #180000;
+@define-color bg-alt rgba(47, 18, 2, 0.86);
+@define-color bg-hover #421502;
+@define-color border rgba(164, 119, 96, 0.4);
+@define-color text #f3ddc5;
+@define-color text-muted #c5a58c;
+@define-color accent #efa370;
+@define-color urgent #4b0303;
+@define-color switch-off #1e1200;
 
 * {
   font-family: "SF Pro", LythMono Nerd Font, YujiBoku, Noto Color Emoji, sans-serif;
@@ -102,6 +103,7 @@
 }
 
 .close-button:hover {
+  color: @text;
   background: @urgent;
 }
 
@@ -168,6 +170,10 @@
   border: 1px solid @border;
   border-radius: 12px;
   box-shadow: none;
+}
+
+.widget-dnd > switch {
+  background: @switch-off;
 }
 
 .widget-title > button:hover,
